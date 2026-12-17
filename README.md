@@ -1,59 +1,53 @@
 <img src="banner.svg" width="100%" alt="Koshika Rakumar"/>
 
-<div align="center">
+<h2 align="center">Hi 👋, I'm Koshika Rakumar</h2>
+<p align="center">CSE Undergraduate at the University of Moratuwa</p>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-0A0F24?style=for-the-badge&logo=vercel&logoColor=A78BFA)](https://portfolio-koshi10.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A0F24?style=for-the-badge&logo=linkedin&logoColor=A78BFA)](https://www.linkedin.com/in/koshika-rakumar-732b33336/)
-[![Email](https://img.shields.io/badge/Email-0A0F24?style=for-the-badge&logo=gmail&logoColor=A78BFA)](mailto:rakukoshi@gmail.com)
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Koshi2004&label=Profile%20views&color=7C3AED&style=for-the-badge" alt="Profile views"/>
+</p>
 
-</div>
+## 🚀 About Me
 
-## About Me
+- 🎓 BSc Engineering (Hons) in Computer Science and Engineering
+- 🤖 Interested in Machine Learning, Data Science and Backend Development
+- 🌱 Currently building **ForecastIQ** and **Handwritten Number Recognition**
+- 🌐 Portfolio: [portfolio-koshi10.vercel.app](https://portfolio-koshi10.vercel.app)
+- 📫 Reach me: **rakukoshi@gmail.com**
 
-I'm a Computer Science and Engineering undergraduate at the **University of Moratuwa**, interested in **Machine Learning, Data Science and Backend Development**. I enjoy building practical software and learning through hands-on projects.
+## 🛠️ Languages and Tools
 
-## Featured Projects
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,java,js,ts,react,nextjs,nodejs,express,fastapi,tailwind,mysql,postgres,mongodb,redis,sklearn,git,docker,githubactions,azure,linux,vscode,postman&perline=8" alt="Tech stack"/>
+</p>
+
+## 💼 Projects
 
 | Project | Description | Tech |
 |---|---|---|
-| [**MedSync**](https://github.com/Koshi2004/MedSync) | Clinic management system with appointments, consultations and billing | Next.js, TypeScript, PostgreSQL |
-| [**Prognose**](https://github.com/Koshi2004/Prognose) | Predicts student grades and gives AI study tips | Scikit-learn, FastAPI, React |
-| [**ForecastIQ**](https://github.com/Koshi2004/forecastiq) | Sales demand forecasting for small shops *(in progress)* | FastAPI, PostgreSQL |
-| [**Handwritten Number Recognition**](https://github.com/Koshi2004/Handwritten-Number-Recognition) | Reads multi-digit numbers from photos *(in progress)* | Python, OpenCV, Keras |
+| [**MedSync**](https://github.com/Koshi2004/MedSync) | Clinic management system | Next.js, TypeScript, PostgreSQL |
+| [**Prognose**](https://github.com/Koshi2004/Prognose) | Student grade prediction with AI study tips | Scikit-learn, FastAPI, React |
+| [**ForecastIQ**](https://github.com/Koshi2004/forecastiq) | Sales demand forecasting *(in progress)* | FastAPI, PostgreSQL |
+| [**Handwritten Number Recognition**](https://github.com/Koshi2004/Handwritten-Number-Recognition) | Reads numbers from photos *(in progress)* | Python, OpenCV, Keras |
 | [**Smart Campus Event Dashboard**](https://github.com/Koshi2004/SCED_Project) | Event management with email reminders | React, Node.js, MySQL |
-| [**Pintos**](https://github.com/Koshi2004/PintOS) | OS kernel: scheduling and system calls | C, x86 |
+| [**Pintos**](https://github.com/Koshi2004/PintOS) | OS kernel implementation | C, x86 |
 
-## Tech Stack
+## 📊 GitHub Stats
 
-**Languages**
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Koshi2004&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats"/>
+  <img height="170" src="https://streak-stats.demolab.com?user=Koshi2004&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+</p>
 
-![Python](https://img.shields.io/badge/Python-0A0F24?style=flat-square&logo=python&logoColor=A78BFA)
-![C++](https://img.shields.io/badge/C++-0A0F24?style=flat-square&logo=cplusplus&logoColor=A78BFA)
-![Java](https://img.shields.io/badge/Java-0A0F24?style=flat-square&logo=openjdk&logoColor=A78BFA)
+## 🐍 Contributions
 
-**Machine Learning and Data**
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Koshi2004/Koshi2004/output/snake-dark.svg" width="100%" alt="Contribution snake"/>
+</p>
 
-![NumPy](https://img.shields.io/badge/NumPy-0A0F24?style=flat-square&logo=numpy&logoColor=A78BFA)
-![Pandas](https://img.shields.io/badge/Pandas-0A0F24?style=flat-square&logo=pandas&logoColor=A78BFA)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-0A0F24?style=flat-square&logo=scikitlearn&logoColor=A78BFA)
+## 🤝 Connect With Me
 
-**Web and Backend**
-
-![FastAPI](https://img.shields.io/badge/FastAPI-0A0F24?style=flat-square&logo=fastapi&logoColor=A78BFA)
-![Node.js](https://img.shields.io/badge/Node.js-0A0F24?style=flat-square&logo=nodedotjs&logoColor=A78BFA)
-![React](https://img.shields.io/badge/React-0A0F24?style=flat-square&logo=react&logoColor=A78BFA)
-
-**Databases and Tools**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0A0F24?style=flat-square&logo=postgresql&logoColor=A78BFA)
-![MySQL](https://img.shields.io/badge/MySQL-0A0F24?style=flat-square&logo=mysql&logoColor=A78BFA)
-![Git](https://img.shields.io/badge/Git-0A0F24?style=flat-square&logo=git&logoColor=A78BFA)
-![Docker](https://img.shields.io/badge/Docker-0A0F24?style=flat-square&logo=docker&logoColor=A78BFA)
-
----
-
-<div align="center">
-
-Open to internships, collaborations and learning opportunities.
-
-</div>
+<p align="center">
+  <a href="https://www.linkedin.com/in/koshika-rakumar-732b33336/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
+  <a href="mailto:rakukoshi@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+</p>
