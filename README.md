@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0A0F24,100:7C3AED&text=Koshika%20Rakumar&fontColor=ffffff&fontSize=44&fontAlignY=38&desc=CSE%20Undergraduate%20%7C%20Machine%20Learning%20%26%20Data%20Science&descAlignY=60&descSize=16" width="100%" alt="Koshika Rakumar"/>
+<img src="banner.svg" width="100%" alt="Koshika Rakumar"/>
 
 <div align="center">
 
