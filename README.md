@@ -39,7 +39,7 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-<img src="https://portfolio-koshi10.vercel.app/projects/medsync.svg" width="100%" alt="MedSync"/>
+<img src="https://raw.githubusercontent.com/Koshi2004/koshi-portfolio/main/public/projects/medsync.svg" width="100%" alt="MedSync"/>
 <h3>🏥 MedSync</h3>
 <p>Clinic management with appointments, consultations, prescriptions and billing.</p>
 <p><code>Next.js</code> <code>TypeScript</code> <code>PostgreSQL</code></p>
@@ -47,7 +47,7 @@
 <a href="https://medsync-uom-ewephsdhgzcedhax.indiasouthcentral-01.azurewebsites.net"><img src="https://img.shields.io/badge/Live_Demo-7C3AED?style=for-the-badge"/></a>
 </td>
 <td width="50%" valign="top">
-<img src="https://portfolio-koshi10.vercel.app/projects/prognose.svg" width="100%" alt="Prognose"/>
+<img src="https://raw.githubusercontent.com/Koshi2004/koshi-portfolio/main/public/projects/prognose.svg" width="100%" alt="Prognose"/>
 <h3>🎓 Prognose</h3>
 <p>Predicts final grades with a Random Forest model and gives AI study tips.</p>
 <p><code>Scikit-learn</code> <code>FastAPI</code> <code>React</code></p>
@@ -56,14 +56,14 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<img src="https://portfolio-koshi10.vercel.app/projects/forecastiq.svg" width="100%" alt="ForecastIQ"/>
+<img src="https://raw.githubusercontent.com/Koshi2004/koshi-portfolio/main/public/projects/forecastiq.svg" width="100%" alt="ForecastIQ"/>
 <h3>📈 ForecastIQ</h3>
 <p>Sales demand forecasting for small shops. <b>In progress.</b></p>
 <p><code>FastAPI</code> <code>PostgreSQL</code> <code>pytest</code></p>
 <a href="https://github.com/Koshi2004/forecastiq"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github"/></a>
 </td>
 <td width="50%" valign="top">
-<img src="https://portfolio-koshi10.vercel.app/projects/digits.svg" width="100%" alt="Handwritten Number Recognition"/>
+<img src="https://raw.githubusercontent.com/Koshi2004/koshi-portfolio/main/public/projects/digits.svg" width="100%" alt="Handwritten Number Recognition"/>
 <h3>✍️ Number Recognition</h3>
 <p>Reads handwritten multi-digit numbers from photos. <b>In progress.</b></p>
 <p><code>Python</code> <code>OpenCV</code> <code>Keras</code></p>
@@ -72,14 +72,14 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<img src="https://portfolio-koshi10.vercel.app/projects/sced.svg" width="100%" alt="SCED"/>
+<img src="https://raw.githubusercontent.com/Koshi2004/koshi-portfolio/main/public/projects/sced.svg" width="100%" alt="SCED"/>
 <h3>🗓️ Smart Campus Events</h3>
 <p>Event management with registration and automated email reminders.</p>
 <p><code>React</code> <code>Node.js</code> <code>MySQL</code></p>
 <a href="https://github.com/Koshi2004/SCED_Project"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github"/></a>
 </td>
 <td width="50%" valign="top">
-<img src="https://portfolio-koshi10.vercel.app/projects/pintos.svg" width="100%" alt="Pintos"/>
+<img src="https://raw.githubusercontent.com/Koshi2004/koshi-portfolio/main/public/projects/pintos.svg" width="100%" alt="Pintos"/>
 <h3>🧵 Pintos Kernel</h3>
 <p>Priority scheduling, system calls and user programs in an OS kernel.</p>
 <p><code>C</code> <code>x86</code> <code>QEMU</code></p>
@@ -96,12 +96,34 @@
   <img height="170" src="https://streak-stats.demolab.com?user=Koshi2004&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
 </p>
 
-## 🐍 Contributions
+## 🏆 Highlights
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Koshi2004/Koshi2004/output/snake-dark.svg?v=2" width="100%" alt="Contribution snake"/>
-</p>
+<table align="center">
+<tr>
+<td align="center" width="33%">
+<h3>🥇</h3>
+<b>President's Award</b><br/>
+G.C.E. A/L Super Merit, 2024
+</td>
+<td align="center" width="33%">
+<h3>🚀</h3>
+<b>DeploySprint 2026</b><br/>
+Finalist, Team BlackOps
+</td>
+<td align="center" width="33%">
+<h3>📐</h3>
+<b>Mathematics Quiz</b><br/>
+Second Place, 2023
+</td>
+</tr>
+</table>
 
+## 📜 Certifications
+
+- **NVIDIA:** Fundamentals of Accelerated Data Science
+- **University of Moratuwa:** Web Development Beginners
+- **HackerRank:** Java and Python
+- **Simplilearn:** C++ Programming
 ## 🤝 Connect With Me
 
 <p align="center">
